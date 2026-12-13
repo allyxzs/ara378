@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect x="0" y="0" width="820" height="460" fill="#f4f1ea"/>
+<line x1="0" y1="0" x2="0" y2="460" stroke="#e3ddd0" stroke-width="1"/>
+<line x1="82" y1="0" x2="82" y2="460" stroke="#e3ddd0" stroke-width="1"/>
+<line x1="164" y1="0" x2="164" y2="460" stroke="#e3ddd0" stroke-width="1"/>
+<line x1="246" y1="0" x2="246" y2="460" stroke="#e3ddd0" stroke-width="1"/>
+<line x1="328" y1="0" x2="328" y2="460" stroke="#e3ddd0" stroke-width="1"/>
+<line x1="410" y1="0" x2="410" y2="460" stroke="#e3ddd0" stroke-width="1"/>
+<line x1="492" y1="0" x2="492" y2="460" stroke="#e3ddd0" stroke-width="1"/>
+<line x1="574" y1="0" x2="574" y2="460" stroke="#e3ddd0" stroke-width="1"/>
+<line x1="656" y1="0" x2="656" y2="460" stroke="#e3ddd0" stroke-width="1"/>
+<line x1="738" y1="0" x2="738" y2="460" stroke="#e3ddd0" stroke-width="1"/>
+<line x1="820" y1="0" x2="820" y2="460" stroke="#e3ddd0" stroke-width="1"/>
+<text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#1c2733" text-anchor="start">Plano ótimo: 75 vagões, custo 635</text>
+<text x="36" y="68" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#5d6d7e" text-anchor="start">largura da linha = vagões na rota · canto noroeste custaria 755</text>
+<polyline points="190,130 368,130 422,185 600,185" fill="none" stroke="#1450a0" stroke-width="8.8" stroke-linejoin="round" opacity="0.85"/>
+<text x="395" y="149" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#1450a0" text-anchor="middle">15</text>
+<polyline points="190,130 318,130 472,285 600,285" fill="none" stroke="#1450a0" stroke-width="4.3" stroke-linejoin="round" opacity="0.85"/>
+<text x="395" y="199" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#1450a0" text-anchor="middle">5</text>
+<polyline points="190,240 323,240 467,95 600,95" fill="none" stroke="#c0392b" stroke-width="8.8" stroke-linejoin="round" opacity="0.85"/>
+<text x="395" y="159" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#c0392b" text-anchor="middle">15</text>
+<polyline points="190,240 373,240 417,285 600,285" fill="none" stroke="#c0392b" stroke-width="8.8" stroke-linejoin="round" opacity="0.85"/>
+<text x="395" y="254" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#c0392b" text-anchor="middle">15</text>
+<polyline points="190,350 313,350 477,185 600,185" fill="none" stroke="#1e8449" stroke-width="6.5" stroke-linejoin="round" opacity="0.85"/>
+<text x="395" y="259" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#1e8449" text-anchor="middle">10</text>
+<polyline points="190,350 380,350 410,380 600,380" fill="none" stroke="#1e8449" stroke-width="8.8" stroke-linejoin="round" opacity="0.85"/>
+<text x="395" y="357" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" fill="#1e8449" text-anchor="middle">15</text>
+<circle cx="190" cy="130" r="12" fill="#ffffff" stroke="#1450a0" stroke-width="4"/>
+<text x="168" y="128" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#1c2733" text-anchor="end">Pátio Norte</text>
+<text x="168" y="148" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#5d6d7e" text-anchor="end">oferta 20</text>
+<circle cx="190" cy="240" r="12" fill="#ffffff" stroke="#c0392b" stroke-width="4"/>
+<text x="168" y="238" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#1c2733" text-anchor="end">Pátio Leste</text>
+<text x="168" y="258" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#5d6d7e" text-anchor="end">oferta 30</text>
+<circle cx="190" cy="350" r="12" fill="#ffffff" stroke="#1e8449" stroke-width="4"/>
+<text x="168" y="348" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#1c2733" text-anchor="end">Pátio Sul</text>
+<text x="168" y="368" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#5d6d7e" text-anchor="end">oferta 25</text>
+<circle cx="600" cy="95" r="12" fill="#ffffff" stroke="#b8860b" stroke-width="4"/>
+<text x="622" y="93" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#1c2733" text-anchor="start">Mercado</text>
+<text x="622" y="113" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#5d6d7e" text-anchor="start">demanda 15</text>
+<circle cx="600" cy="185" r="12" fill="#ffffff" stroke="#1450a0" stroke-width="4"/>
+<text x="622" y="183" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#1c2733" text-anchor="start">Universidade</text>
+<text x="622" y="203" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#5d6d7e" text-anchor="start">demanda 25</text>
+<circle cx="600" cy="285" r="12" fill="#ffffff" stroke="#c0392b" stroke-width="4"/>
+<text x="622" y="283" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#1c2733" text-anchor="start">Hospital</text>
+<text x="622" y="303" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#5d6d7e" text-anchor="start">demanda 20</text>
+<circle cx="600" cy="380" r="12" fill="#ffffff" stroke="#1e8449" stroke-width="4"/>
+<text x="622" y="378" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" fill="#1c2733" text-anchor="start">Parque</text>
+<text x="622" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" fill="#5d6d7e" text-anchor="start">demanda 15</text>
+<rect x="0" y="420" width="820" height="40" fill="#1c2733"/>
+<text x="36" y="446" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" fill="#ffffff" text-anchor="start">Sinkhorn (plano exato = 0):  eps 1,0 -> custo 0,268941 · eps 0,5 -> custo 0,119203 · eps 0,1 -> custo 0,000045</text>
+</svg>
