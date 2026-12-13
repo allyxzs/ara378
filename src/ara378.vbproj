@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ara378</AssemblyName>
+    <RootNamespace></RootNamespace>
+    <StartupObject>Ara378.Program</StartupObject>
+    <OptionStrict>On</OptionStrict>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Deterministic>true</Deterministic>
+    <RestoreSources></RestoreSources>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Transporte.vb" />
+    <Compile Include="Svg.vb" />
+    <Compile Include="Servidor.vb" />
+    <Compile Include="Program.vb" />
+  </ItemGroup>
+</Project>
