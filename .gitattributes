@@ -1,0 +1,2 @@
+*.vb linguist-detectable=true
+assets/*.svg linguist-detectable=false
