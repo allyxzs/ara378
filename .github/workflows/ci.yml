@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Testes
+        run: |
+          chmod +x bin/ara378
+          make test
+      - name: Versão e demo
+        run: |
+          ./bin/ara378 --version
+          ./bin/ara378 demo
+      - name: logo.svg e grafico.svg determinísticos
+        run: |
+          make logo grafico
+          git diff --exit-code assets/logo.svg assets/grafico.svg
