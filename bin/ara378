@@ -1,0 +1,67 @@
+#!/bin/sh
+# Lançador do ARA 378 — Transporte ótimo em Visual Basic.
+# Usa DOTNET do ambiente, ou "dotnet" do PATH, ou ~/dotnet/dotnet.
+# Requer o .NET SDK 8 (https://dotnet.microsoft.com); zero pacotes NuGet.
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+cd "$DIR" || exit 1
+
+# HOME real (funciona até com env -i, para achar ~/dotnet e o cache)
+REAL_HOME=${HOME:-}
+if [ -z "$REAL_HOME" ]; then
+  REAL_HOME=$(getent passwd "$(id -u)" 2>/dev/null | cut -d: -f6)
+fi
+if [ -z "${HOME:-}" ]; then
+  HOME=${REAL_HOME:-$DIR/build/.home}
+  export HOME
+fi
+if [ -z "${PATH:-}" ]; then
+  PATH="/usr/local/bin:/usr/bin:/bin"
+  export PATH
+fi
+
+DOTNET_BIN=${DOTNET:-}
+if [ -z "$DOTNET_BIN" ]; then
+  if command -v dotnet >/dev/null 2>&1; then
+    DOTNET_BIN=dotnet
+  else
+    for base in "$REAL_HOME" "$DIR/../.." /home/*; do
+      if [ -n "$base" ] && [ -x "$base/dotnet/dotnet" ]; then
+        DOTNET_BIN="$base/dotnet/dotnet"
+        DOTNET_ROOT="$base/dotnet"
+        export DOTNET_ROOT
+        break
+      fi
+    done
+  fi
+  if [ -z "$DOTNET_BIN" ]; then
+    echo "Erro: .NET SDK não encontrado (procurei por dotnet no PATH e em ~/dotnet)." >&2
+    echo "Instale o .NET 8 ou aponte DOTNET para ele." >&2
+    exit 1
+  fi
+fi
+
+export DOTNET_CLI_TELEMETRY_OPTOUT=1
+export DOTNET_NOLOGO=1
+export DOTNET_SKIP_FIRST_TIME_EXPERIENCE=1
+
+precisa_compilar=0
+if [ ! -f build/ara378.dll ]; then
+  precisa_compilar=1
+else
+  for fonte in src/Transporte.vb src/Svg.vb src/Servidor.vb src/Program.vb src/ara378.vbproj; do
+    if [ "$fonte" -nt build/ara378.dll ]; then
+      precisa_compilar=1
+    fi
+  done
+fi
+if [ "$precisa_compilar" -eq 1 ]; then
+  mkdir -p build
+  LOG=$(mktemp "${TMPDIR:-/tmp}/ara378-build.XXXXXX")
+  if ! "$DOTNET_BIN" build src/ara378.vbproj -c Release -o build --nologo -v q >"$LOG" 2>&1; then
+    cat "$LOG" >&2
+    rm -f "$LOG"
+    exit 1
+  fi
+  rm -f "$LOG"
+fi
+exec "$DOTNET_BIN" build/ara378.dll "$@"
